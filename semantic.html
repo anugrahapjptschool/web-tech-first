@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Semantic Elements Practice Sheet</title>
+</head>
+<body>
+
+    <!-- 1. Basic Page Structure: header, nav, main, footer -->
+    <header>
+        <h1>Practice Central Hub</h1>
+        <nav>
+            <ul>
+                <li><a href="#articles-section">Articles</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- 2. Section inside Section: A thematic grouping with a sub-group -->
+        <section id="articles-section">
+            <h2>Featured Content Overview</h2>
+            <p>A collection of articles covering various <strong>HTML</strong> topics.</p>
+            
+            <section>
+                <h3>Technical Articles</h3>
+                <p>Focused articles on coding techniques.</p>
+
+                <!-- 3. Article inside Article: A blog post with comments -->
+                <article>
+                    <!-- The Main Blog Post -->
+                    <h2>Understanding the &lt;article&gt; Element</h2>
+                    
+                    <!-- 4. Text Semantics -->
+                    <p>
+                        The <em>key</em> takeaway is that articles are self-contained units. This is a <code>code snippet</code>.
+                        This article was published on <time datetime="2025-12-10">Dec 10, 2025</time>.
+                    </p>
+
+                    <!-- 5. Section inside Article: Grouping comments within the article -->
+                    <section>
+                        <h3>User Comments</h3>
+                        
+                        <article>
+                            <!-- A Comment (Inner Article) -->
+                            <h4>Comment from Alex</h4>
+                            <p>Great explanation! I use <abbr title="Accessibility">A11y</abbr> best practices now.</p>
+                        </article>
+                        
+                        <article>
+                             <!-- Another Comment (Inner Article) -->
+                            <h4>Comment from Beth</h4>
+                            <blockquote>"Semantic HTML is awesome!"</blockquote>
+                            <cite>A famous quote</cite>
+                        </article>
+                    </section>
+                </article>
+            </section>
+        </section>
+
+        <!-- 6. Aside: Tangentially related content (Sidebar) -->
+        <aside>
+            <h2>Related Links</h2>
+            <ul>
+                <li><a href="#">W3C Standards</a></li>
+                <li><a href="#">MDN Web Docs</a></li>
+            </ul>
+        </aside>
+
+        <!-- 7. Figure and Figcaption: Media semantics -->
+        <figure>
+            <img src="placeholder-image.jpg" alt="A placeholder diagram for HTML structure" style="width:100px;">
+            <figcaption>Figure 1: A general diagram of semantic layout.</figcaption>
+        </figure>
+    </main>
+
+    <!-- 8. Footer: Page-level information -->
+    <footer>
+        <p>&copy; 2025 Semantic Practice Website</p>
+        <p id="contact">Contact us at [email protected]</p>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form name="Login" action="./hyperlink.html" method="get"> 
+        <h1> Sankalpa College Admission Form </h1>
+        First Name: <br/>
+        <input type = "text" name = "fname" placeholder="First Name" required> <br/>
+        <br/>
+        Middle Name: <br/>
+        <input type="text" name = "mname" placeholder="Middle Name"> <br/>
+        <br/>
+        Last Name: <br/>
+        <input type="text" name = "lname" placeholder="Last Name" required> <br/>
+        <br/>
+        
+        Date of Birth: <br/>
+        <input type="date" name="dob" required> <br/>
+        <br/>
+
+        Budget: <br/>
+        Min: 500,000 <input type="range" name="budget"> Max: 1,000,000 <br/>
+        <br/>
+
+        Email Address: <br/>
+        <input type="email" name = "email" placeholder="Email"> <br/>
+        <br/>
+        Phone Number: <br/>
+        <input type="number" name = "phone" placeholder="Phone Number" required> <br/>
+        <br/>
+        Gender: 
+        <input type = "radio" name = "gender" value = "Male" required> Male
+        <input type = "radio" name = "gender" value = "Female" required> Female
+        <br/>
+        <br/>
+        Address: <br/>
+        <input type = "text" name = "address" placeholder="Address">
+        <br/>
+        <br/>
+
+
+        Interested Course: <br/>
+        <select name = "subject" id = "subject">
+            <option value="BITM1"> BITM 1st Semester</option>
+            <option value="BHM1"> BHM 1st Semester </option>
+        </select>
+        <br/>
+        <br/>
+        How did you hear about us? <br/>
+        <input type = "checkbox" name = "source" value = "online"> Online Search <br/>
+        <input type = "checkbox" name = "source" value = "friends"> From friends <br/>
+        <input type = "checkbox" name = "source" value = "family"> From family <br/>
+        <br/>
+
+        Upload NID: <br/> 
+        <input type="file" name="id">
+        <br/> <br/>
+        
+        <label for ="Message">Message (if any):</label>
+        <input type="text" name = "Message"> <br/>
+        <br/> <br/>
+        <input type = "submit" name = "submit" value = " Submit ">
+
+        <br/> <br/>
+
+        
+    </form>
+</body>
+</html>
